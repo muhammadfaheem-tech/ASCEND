@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Capacitor Android generated artifacts
+android/.gradle/
+android/app/build/
+android/local.properties
+
+# Local dumps & OS files
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+{
+  "name": "Ascend",
+  "description": "A privacy-first personal growth companion for students and self-learners to plan tomorrow, execute today's tasks and habits, and reflect at bedtime.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
